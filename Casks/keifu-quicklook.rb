@@ -1,6 +1,6 @@
 cask "keifu-quicklook" do
-  version "1.0.0"
-  sha256 "49223f6c6d530e01c45e48b5e99bccf4cc7b9a199b9c3df8330a3fbe86d0f71f"
+  version "1.1.0"
+  sha256 "523900524abeea0c296e4a3a333d481f719c4034e601249aaf7080badf0fb559"
 
   url "https://github.com/taisukey/keifu-quicklook/releases/download/v#{version}/KeifuQuickLook-#{version}.zip"
   name "Keifu QuickLook"
